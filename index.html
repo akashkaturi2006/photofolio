@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dumpala Sanyasi Rao | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Dumpala Sanyasi Rao, B.Tech Computer Science student at Lendi Institute of Engineering and Technology.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+    <div class="particles-bg" id="particles-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">&lt;Sanyasi /&gt;</a>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-nav" id="mobile-nav">
+        <div class="mobile-nav-links">
+            <a href="#home" class="mobile-nav-link" onclick="closeMenu()">Home</a>
+            <a href="#about" class="mobile-nav-link" onclick="closeMenu()">About</a>
+            <a href="#skills" class="mobile-nav-link" onclick="closeMenu()">Skills</a>
+            <a href="#projects" class="mobile-nav-link" onclick="closeMenu()">Projects</a>
+            <a href="#contact" class="mobile-nav-link" onclick="closeMenu()">Contact</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Dumpala Sanyasi Rao</h1>
+                <h2 class="title">B.Tech Computer Science Student <span class="divider">|</span> Programmer <span
+                        class="divider">|</span> Problem Solver</h2>
+                <p class="intro">
+                    A passionate Computer Science student who enjoys programming, logical problem solving, aptitude,
+                    reasoning, and continuous learning.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com/in/sanyasirao-dumpala-987345a0/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                            </path>
+                            <rect x="2" y="9" width="4" height="12"></rect>
+                            <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal">
+                <div class="image-border-glow">
+                    <img src="sunnybro.jpeg" alt="Dumpala Sanyasi Rao" class="hero-image"
+                        onerror="this.src='https://via.placeholder.com/400?text=Sanyasi+Rao'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content reveal">
+                <div class="about-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="prompt">guest@portfolio:~$</span> whoami</p>
+                            <p class="output">Dumpala Sanyasi Rao</p>
+                            <p><span class="prompt">guest@portfolio:~$</span> cat education.txt</p>
+                            <p class="output">Final-year B.Tech Computer Science student at Lendi Institute of
+                                Engineering and Technology.</p>
+                            <p><span class="prompt">guest@portfolio:~$</span> ./show_interests.sh</p>
+                            <p class="output">> Programming<br>> Logical thinking<br>> Aptitude & Reasoning<br>>
+                                Continuous technical growth</p>
+                            <p><span class="prompt blink">_</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I am a highly motivated final-year Computer Science student with a strong foundation in
+                        programming and analytical problem-solving. I thrive on tackling complex logical challenges and
+                        continuously expanding my technical skill set.
+                    </p>
+                    <div class="info-card card">
+                        <div class="info-item">
+                            <span class="info-label">Degree:</span>
+                            <span class="info-value">B.Tech in Computer Science</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Institution:</span>
+                            <span class="info-value">Lendi Institute of Engineering and Technology</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Graduation:</span>
+                            <span class="info-value">2027</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Experience:</span>
+                            <span class="info-value">Fresher / Open to Opportunities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Arsenal</h2>
+            <div class="skills-grid reveal">
+
+                <div class="skill-category card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Programming</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">C</span>
+                    </div>
+                </div>
+
+                <div class="skill-category card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                        </svg>
+                    </div>
+                    <h3>Problem Solving</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Aptitude</span>
+                        <span class="skill-badge">Logical Reasoning</span>
+                        <span class="skill-badge">Arithmetic Problem Solving</span>
+                    </div>
+                </div>
+
+                <div class="skill-category card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>Professional Skills</h3>
+                    <div class="skill-items">
+                        <span class="skill-badge">Communication Skills</span>
+                        <span class="skill-badge">Continuous Learning</span>
+                        <span class="skill-badge">Analytical Thinking</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2 class="section-title reveal">Featured Project</h2>
+            <div class="project-featured reveal card glow-card">
+                <div class="project-content">
+                    <h3 class="project-title">Vectorless RAG</h3>
+                    <p class="project-subtitle">An Explainable, Intent-Driven Resume Search System Using Hierarchical
+                        Document Indexing</p>
+                    <p class="project-desc">
+                        Designed to address the limitations of traditional vector-based search, this system introduces
+                        an explainable and intent-driven approach to resume search. By utilizing hierarchical document
+                        indexing, it significantly improves the accuracy and interpretability of retrieval operations.
+                    </p>
+                    <div class="project-tags">
+                        <span class="tag">Hierarchical Indexing</span>
+                        <span class="tag">Intent-Driven Search</span>
+                        <span class="tag">Explainable AI</span>
+                    </div>
+                </div>
+                <div class="project-visual">
+                    <div class="abstract-visual">
+                        <div class="node n1"></div>
+                        <div class="node n2"></div>
+                        <div class="node n3"></div>
+                        <div class="node n4"></div>
+                        <svg class="connections" width="100%" height="100%">
+                            <line x1="20%" y1="30%" x2="70%" y2="20%" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="4" />
+                            <line x1="70%" y1="20%" x2="80%" y2="70%" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="4" />
+                            <line x1="80%" y1="70%" x2="30%" y2="80%" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="4" />
+                            <line x1="30%" y1="80%" x2="20%" y2="30%" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="4" />
+                            <line x1="20%" y1="30%" x2="80%" y2="70%" stroke="currentColor" stroke-width="2"
+                                stroke-dasharray="4" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What I Bring Section -->
+    <section id="value" class="value section bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">What I Bring</h2>
+            <div class="value-grid reveal">
+                <div class="value-item card">
+                    <h4>Programming Foundation</h4>
+                    <p>Solid grasp of core programming concepts and paradigms, ready to build robust software solutions.
+                    </p>
+                </div>
+                <div class="value-item card">
+                    <h4>Analytical Thinking</h4>
+                    <p>Strong ability to break down complex problems into manageable components and develop logical
+                        solutions.</p>
+                </div>
+                <div class="value-item card">
+                    <h4>Communication</h4>
+                    <p>Clear and effective communication skills, facilitating seamless collaboration within teams.</p>
+                </div>
+                <div class="value-item card">
+                    <h4>Learning Mindset</h4>
+                    <p>Enthusiastic about adapting to new technologies and continuously expanding my technical horizons.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-wrapper reveal">
+                <div class="contact-info card">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for opportunities, collaborations, or just to say hello!</p>
+
+                    <div class="contact-details">
+                        <a href="mailto:dumpalasanyasirao123@gmail.com" class="contact-method">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                    </path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <span>dumpalasanyasirao123@gmail.com</span>
+                        </a>
+                        <a href="tel:+9182810221" class="contact-method">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <span>+91 82810 221?</span>
+                        </a>
+                        <a href="https://linkedin.com/in/sanyasirao-dumpala-987345a0/" target="_blank"
+                            rel="noopener noreferrer" class="contact-method">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </div>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form card" id="contact-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required placeholder="Job Opportunity">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo">&lt;Sanyasi /&gt;</span>
+                <p class="tagline">"Building skills. Solving problems. Growing every day."</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="https://linkedin.com/in/sanyasirao-dumpala-987345a0/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <div class="footer-copy">
+                &copy; <span id="year"></span> Dumpala Sanyasi Rao. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
